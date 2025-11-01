@@ -1,0 +1,177 @@
+{
+  "heading": "Perfect Tenses",
+  "topics": [
+    {
+      "heading": "Perfect Tenses",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "The future perfect tense can be used to make predictions about completed actions in the future.",
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which sentence uses the future perfect tense correctly?",
+    "options": [
+      "I will have finished my homework by 8 PM tonight.",
+      "She has finished her homework by 8 PM tonight.",
+      "They had finished their homework by 8 PM tonight.",
+      "We have had finished our homework by 8 PM tonight."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank:<br> I _______ (never/try) sushi before last night's dinner.",
+    "options": ["have never tried", "had never tried", "will have never tried", "never try"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "The present perfect tense uses 'had' + past participle.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank according to the future perfect tense:<br> By the time we reach the airport, the plane _______ (take off).",
+    "options": ["has taken off", "had taken off", "will have taken off", "takes off"],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Past perfect tense is formed using 'have/has' + past participle.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Which sentence uses the present perfect tense correctly?",
+    "options": [
+      "I have went to the store yesterday.",
+      "She has gone to the store three times this week.",
+      "They have go to the store every day.",
+      "We has been to the store last month."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank:<br> Before I moved to this city, I _______ (never/see) snow.",
+    "options": ["have never seen", "had never seen", "will have never seen", "never see"],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "The future perfect tense can describe actions that will be in progress at a specific time in the future.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blank:<br> By next summer, I _______ (learn) how to swim.",
+    "options": ["have learned", "had learned", "will have learned", "learn"],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "The present perfect tense can be used to describe actions that are still ongoing.",
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which sentence uses the past perfect tense correctly?",
+    "options": [
+      "I had eaten lunch when she called.",
+      "She has eaten lunch when I called.",
+      "They will have eaten lunch when we call.",
+      "We have had eaten lunch when you called."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Fill in the blank according to the present perfect tense:<br> They _______ (live) in this house for ten years now.",
+    "options": ["have lived", "had lived", "will have lived", "lives"],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Future perfect tense uses 'had' + past participle.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank according to the past perfect tense:<br> She _______ (already/finish) her homework when I called.",
+    "options": ["has already finished", "had already finished", "will have already finished", "already finishes"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "The present perfect tense always uses 'have' for all subjects.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence uses the future perfect tense correctly?",
+    "options": [
+      "I will finish my project by next week.",
+      "I will have finished my project by next week.",
+      "I have finished my project by next week.",
+      "I had finished my project by next week."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank:<br> By the time you arrive, we _______ (prepare) dinner.",
+    "options": ["have prepared", "had prepared", "will have prepared", "prepares"],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank:<br> Before I met you, I _______ (never/have) a true friend.",
+    "options": ["have never had", "had never had", "will have never had", "never have"],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Which sentence uses the present perfect tense correctly?",
+    "options": [
+      "I have ate lunch already.",
+      "She have seen that movie before.",
+      "They has gone to school.",
+      "We have known each other for years."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the proverb “A closed mouth catches no flies” mean?",
+    "options": [
+      "It’s best to keep quiet sometimes.",
+      "Talking too much helps you make friends.",
+      "You should always speak your mind."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "What lesson does the proverb “The darkest hour has only sixty minutes” teach?",
+    "options": [
+      "Time moves slowly when you’re sad.",
+      "Every problem lasts forever.",
+      "Difficult times don’t last forever; there’s always hope."
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
